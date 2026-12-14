@@ -5,7 +5,7 @@
 ## Cafe Menu
 
 ### Coffee
-
+!
 | Item | Price |
 |---|---:|
 | Espresso | ₹120 |
