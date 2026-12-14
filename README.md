@@ -1,6 +1,6 @@
 # The Haven Cafe
 
-![image not found[(https://i.pinimg.com/1200x/c5/0d/7a/c50d7ae33c0603118036f91e84d3e720.jpg)
+![image not found](https://i.pinimg.com/1200x/c5/0d/7a/c50d7ae33c0603118036f91e84d3e720.jpg)
 ## Cafe Menu
 
 ### Coffee
