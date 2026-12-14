@@ -17,7 +17,7 @@
 | Cafe Mocha | ₹230 |
 
 ### Tea & Refreshers
-
+![image not found](https://i.pinimg.com/736x/65/64/96/65649681d30ae64425dae5f45409dd2d.jpg)
 | Item | Price |
 |---|---:|
 | Masala Chai | ₹100 |
